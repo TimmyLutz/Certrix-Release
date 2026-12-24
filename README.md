@@ -12,4 +12,4 @@ Lizenzen und Hilfe: [lutz.consulting](https://lutz.consulting/), support@lutz.co
 ---
 
 This repository only hosts the released versions of Certrix, a TLS certificate monitoring and replacement
-tool by Lutz Consulting. Installed programs look for updates here and verify the signature before installing.
+tool by Lutz Consulting AG. Installed programs look for updates here and verify the signature before installing.
